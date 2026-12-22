@@ -26,7 +26,7 @@ Vetro contributors) draws a window that takes no focus and no keys. It stays loa
 seconds to start. The Shard checks it against a pinned SHA-256 and unpacks it to `/home/owner/share/tmp/vetro-brightness` before every start;
 that folder stays when the Shard is removed. Log: `/tmp/vetro-brightness.log`. If the bar cannot start, the keys work without it.
 
-SHA-256: `24d9c2ae9cc79ae7b6180976aacf039053f72c9f3c467ade6d475c85981fe57d`
+SHA-256: `8666d8a8ffd9b1aa03f433e0c029abbe2eef8847afcc73fbd31befec5f126607`
 
 ## Permissions
 

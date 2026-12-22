@@ -13,6 +13,8 @@
     <DebugType>none</DebugType>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+    <!-- The compiler's default manifest has other line ends on Windows than on Linux, and only Windows reads it. -->
+    <NoWin32Manifest>true</NoWin32Manifest>
     <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
   <ItemGroup>

@@ -93,8 +93,8 @@
         "exec"
       ],
       "url": "dist/channel-brightness-0.2.0.vplugin",
-      "sha256": "9614b5a06784fc0d2561d846b224cb4bd22146ae688bad2f5f2a7387336e24bc",
-      "size": 50125,
+      "sha256": "f7d734ed0e1fea7b116a0a95ff87ccde036d449f7f66053e0e90d2d3a323b9ae",
+      "size": 49741,
       "intercepts": [
         {
           "appId": "vetro.brightness.up",

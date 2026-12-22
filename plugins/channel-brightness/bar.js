@@ -3,7 +3,7 @@
 // It stays loaded and hidden, because starting .NET takes seconds. A bar that does not come up never affects the brightness itself.
 var fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 
-var SHA256 = '24d9c2ae9cc79ae7b6180976aacf039053f72c9f3c467ade6d475c85981fe57d';
+var SHA256 = '8666d8a8ffd9b1aa03f433e0c029abbe2eef8847afcc73fbd31befec5f126607';
 var DIR = '/home/owner/share/tmp/vetro-brightness';
 var UNIT = 'vetro-brightness-bar', PID = '/tmp/vetro-brightness.pid', PIPE = '/tmp/vetro-brightness.ctl', LOG = '/tmp/vetro-brightness.log';
 var RUNTIME = JSON.stringify({ runtimeOptions: { tfm: 'netcoreapp3.1', rollForward: 'Major', framework: { name: 'Microsoft.NETCore.App', version: '3.1.0' },
