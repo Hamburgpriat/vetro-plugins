@@ -47,6 +47,6 @@ Only Vetro itself, on the TV: `GET/POST /remap` and `POST /input` when the page 
 
 ## Data it keeps
 
-The step and the two key codes and the place of the bar, in `ctx.config`.
+The step, the two key codes and the place of the bar, in `ctx.config`.
 
-The keys were tried on a TV (0.1.0). The bar was not yet.
+The keys (0.1.0) and the bar (0.2.0) were tried on a TV.
